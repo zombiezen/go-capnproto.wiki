@@ -265,7 +265,7 @@ advantages.
 
 For more details on writing schemas, see the [Cap'n Proto language
 reference][schema].  The [capnp package docs][pkg-capnp] detail the encoding and
-client API, whereas the [rpc package docs][pkg-capnp] detail how to initiate an
+client API, whereas the [rpc package docs][pkg-rpc] detail how to initiate an
 RPC connection.
 
 [schema]: https://capnproto.org/language.html
